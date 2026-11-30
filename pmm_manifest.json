@@ -1,0 +1,33 @@
+{
+  "mods": [
+    {
+      "author": "Marius Boss",
+      "description": "KB Style Prince for the first outfit",
+      "file": "Kindred_Blade_Prince.jtmod",
+      "game": "T2T",
+      "id": "kindred-blades-prince",
+      "image": "KB Prince.png",
+      "name": "Kindred Blades Prince",
+      "sha256": "9afb82d576be5c923a0a6ad87b24a8dbae28d8026b55297103dfbf782ca9b1fa",
+      "size": 4326488,
+      "targets": "openjade",
+      "type": "mod",
+      "version": "1.0"
+    },
+    {
+      "author": "Marius Boss",
+      "description": "This changes the UI to the look from the Kindred Blades Mod.",
+      "file": "Kindred_Blades_UI.jtmod",
+      "game": "T2T",
+      "id": "kindred-blades-ui",
+      "image": "images/kindred-blades-ui.png",
+      "name": "Kindred Blades UI",
+      "sha256": "cd0592629bd25c85c48c48e32a5340627118ef4c6d0e1905e0079800a0dbaefe",
+      "size": 181152,
+      "targets": "openjade",
+      "type": "mod",
+      "version": "1.0"
+    }
+  ],
+  "schema_version": 1
+}
