@@ -27,6 +27,34 @@
       "targets": "openjade",
       "type": "mod",
       "version": "1.0"
+    },
+    {
+      "author": "Marius Boss",
+      "description": "This replaces the Dark Prince model with the one from the Kindred Blades Mod.",
+      "file": "Kindred Blades Dark Prince.jtmod",
+      "game": "T2T",
+      "id": "kindred-blades-dark-prince",
+      "image": "images/kindred-blades-dark-prince.png",
+      "name": "Kindred Blades Dark Prince",
+      "sha256": "e82a8aa9ddef74969fdff68ef7a0e02999cb2ee829d00dce4684f7ca04821de1",
+      "size": 1614410,
+      "targets": "openjade",
+      "type": "mod",
+      "version": "1.0"
+    },
+    {
+      "author": "Marius Boss",
+      "description": "This replaces the Prince shirtless model with the shirt model from the Kindred Blades mod.",
+      "file": "Kindred Blades Prince (Shirtless Model).jtmod",
+      "game": "T2T",
+      "id": "kindred-blades-prince-shirtless-model",
+      "image": "images/kindred-blades-prince-shirtless-model.png",
+      "name": "Kindred Blades Prince (Shirtless Model)",
+      "sha256": "f08c16ac01687927183404d0286fae19ea85b198509606d7be50778a9117f8b1",
+      "size": 1794535,
+      "targets": "openjade",
+      "type": "mod",
+      "version": "1.0"
     }
   ],
   "schema_version": 1
