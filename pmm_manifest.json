@@ -68,6 +68,34 @@
       "targets": "both",
       "type": "mod",
       "version": "1.0"
+    },
+    {
+      "author": "Marius Boss",
+      "description": "Replaces the DoT with the one from KB mod",
+      "file": "Kindred Blades Dagger of Time.jtmod",
+      "game": "T2T",
+      "id": "kindred-blades-dagger-of-time",
+      "image": "images/kindred-blades-dagger-of-time.png",
+      "name": "Kindred Blades Dagger of Time",
+      "sha256": "af2c3419c354f5ab94838a6c84c9ccdf283313823b75755e3a977b532081b2e7",
+      "size": 288830,
+      "targets": "both",
+      "type": "mod",
+      "version": "1.0"
+    },
+    {
+      "author": "Marius Boss",
+      "description": "Knife from the KB mod",
+      "file": "Kindred Blades Knife.jtmod",
+      "game": "T2T",
+      "id": "kindred-blades-knife",
+      "image": "images/kindred-blades-knife.png",
+      "name": "Kindred Blades Knife",
+      "sha256": "2887fff311a66c76a747db7afde6aedc24e073e588719ecf9e78cffb60feadab",
+      "size": 22595,
+      "targets": "both",
+      "type": "mod",
+      "version": "1.0"
     }
   ],
   "schema_version": 1
