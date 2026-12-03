@@ -55,6 +55,19 @@
       "targets": "openjade",
       "type": "mod",
       "version": "1.0"
+    },
+    {
+      "author": "Marius Boss",
+      "description": "Swords from the Kindred Blades mod",
+      "file": "Kindred Blades Sword.jtmod",
+      "game": "T2T",
+      "id": "kindred-blades-sword",
+      "name": "Kindred Blades Sword",
+      "sha256": "332b9d8a8ebaad74d3836d06fe1607303ae37d48bbdf6a5c2437310f7ee25fcc",
+      "size": 259373,
+      "targets": "both",
+      "type": "mod",
+      "version": "1.0"
     }
   ],
   "schema_version": 1
