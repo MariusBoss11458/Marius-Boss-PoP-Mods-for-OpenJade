@@ -50,11 +50,11 @@
       "id": "kindred-blades-prince-shirtless-model",
       "image": "images/kindred-blades-prince-shirtless-model.png",
       "name": "Kindred Blades Prince (Shirtless Model)",
-      "sha256": "f08c16ac01687927183404d0286fae19ea85b198509606d7be50778a9117f8b1",
-      "size": 1794535,
+      "sha256": "df3300a906a51f762daecaa8dadb6f07294cee92839702e6ea4f05fa13607c5d",
+      "size": 1794662,
       "targets": "openjade",
       "type": "mod",
-      "version": "1.0"
+      "version": "1.1"
     },
     {
       "author": "Marius Boss",
