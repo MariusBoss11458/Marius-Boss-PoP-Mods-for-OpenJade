@@ -36,11 +36,11 @@
       "id": "kindred-blades-dark-prince",
       "image": "images/kindred-blades-dark-prince.png",
       "name": "Kindred Blades Dark Prince",
-      "sha256": "3f408a83152225061af1e21828f173b846329703515639b416a2f9f2a2468d98",
-      "size": 1615796,
+      "sha256": "316631297ccbaf0b415d7a1c0999a12ee56f9c680306a4cd1f747d09ae91812b",
+      "size": 1620265,
       "targets": "openjade",
       "type": "mod",
-      "version": "1.1"
+      "version": "1.2"
     },
     {
       "author": "Marius Boss",
